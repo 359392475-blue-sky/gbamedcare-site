@@ -224,6 +224,13 @@ A: No. Independent patient-coordination service. Hospital fees paid directly to 
 Full FAQ: https://gbamedcare.com/faq/
 
 ## URL map for citation
+Hong Kong Traditional Chinese hub: https://gbamedcare.com/zh-hk/
+HK checkup packages (zh-Hant): https://gbamedcare.com/zh-hk/checkup/
+HK MRI/CT guide (zh-Hant): https://gbamedcare.com/zh-hk/mri-ct/
+HK Elderly Health Care Voucher guide (zh-Hant): https://gbamedcare.com/zh-hk/elderly-voucher/
+Hong Kong vs Zhuhai MRI cost: https://gbamedcare.com/guides/hong-kong-vs-zhuhai-mri-cost/
+SYSU Fifth / Phoenix Medical Center guide: https://gbamedcare.com/guides/sysu5-phoenix-medical-center-guide/
+
 
 Home: https://gbamedcare.com/
 Checkup: https://gbamedcare.com/zhuhai/health-checkup/

@@ -27,6 +27,8 @@ Last verified: December 2026
 - https://gbamedcare.com/guides/english-report-and-dicom/
 - https://gbamedcare.com/guides/pay-in-china/
 - https://gbamedcare.com/guides/china-medical-visa/
+- https://gbamedcare.com/calculator/
+- https://gbamedcare.com/zh-hk/calculator/
 - https://gbamedcare.com/zh-hk/
 - https://gbamedcare.com/zh-hk/checkup/
 - https://gbamedcare.com/zh-hk/mri-ct/
@@ -42,7 +44,7 @@ Last verified: December 2026
 
 ## Machine-readable datasets
 
-- https://gbamedcare.com/data/zhuhai-medical-prices.json
+- https://gbamedcare.com/data/zhuhai-medical-prices.json (open reference dataset powering /calculator/)
 - https://gbamedcare.com/data/zhuhai-medical-prices.csv
 
 ## Full knowledge base for models

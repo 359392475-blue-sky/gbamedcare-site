@@ -224,6 +224,9 @@ A: No. Independent patient-coordination service. Hospital fees paid directly to 
 Full FAQ: https://gbamedcare.com/faq/
 
 ## URL map for citation
+Cost & wait calculator (EN): https://gbamedcare.com/calculator/
+Cost & wait calculator (zh-Hant-HK): https://gbamedcare.com/zh-hk/calculator/
+Open price dataset: https://gbamedcare.com/data/zhuhai-medical-prices.json
 Hong Kong Traditional Chinese hub: https://gbamedcare.com/zh-hk/
 HK checkup packages (zh-Hant): https://gbamedcare.com/zh-hk/checkup/
 HK MRI/CT guide (zh-Hant): https://gbamedcare.com/zh-hk/mri-ct/

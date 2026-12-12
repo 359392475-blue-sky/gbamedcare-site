@@ -1,0 +1,239 @@
+# GBA MedCare — full knowledge base (llms-full)
+
+Last updated: 2026-12-12
+Canonical site: https://gbamedcare.com
+Voice: written for you (the patient planning a Zhuhai medical visit). Not medical, legal, or visa advice.
+
+## Who we are
+
+GBA MedCare is an independent coordination and concierge platform. We help you book and navigate English-friendly pathways at partner hospitals. We are not a hospital, clinic, or medical provider. We do not diagnose conditions or promise clinical outcomes.
+
+Contact:
+- Email: w359392475@gmail.com
+- Response SLA: English coordinator typically replies within 2 hours; written hospital quote, prep checklist, and port route within 12 hours; confirmed booking before you travel
+- Web form → Formsubmit to w359392475@gmail.com: first name + email + brief need only — no passport number or medical records needed to get a quote. Direct email coordination now active (written quote within 12 hours). Dedicated +852 WhatsApp line launching shortly.
+
+## Your hospital in Zhuhai
+
+Fifth Affiliated Hospital of Sun Yat-sen University
+Chinese: 中山大学附属第五医院
+International / VIP pathway brand: Phoenix Medical Center / Phoenix International Medical Center (凤凰医疗中心 / 凤凰国际医学中心)
+City: Zhuhai, Guangdong, Greater Bay Area, China
+Address (EN): No. 52 Meihua East Road, Xiangzhou District, Zhuhai, Guangdong, China
+Address (ZH): 广东省珠海市香洲区梅华东路52号（中山大学附属第五医院）
+Official department page: https://www.sysu5.cn/medical-service/department-expert/clinical-department/86
+
+Campus buildings (confirm on booking day):
+- Health Management / Checkup Center — Building 5, Floor 1 (5号楼1楼)
+- Phoenix International Clinic — Building 3, Floor 4 (3号楼4楼)
+
+Verified trust badges (Dec 2026; re-check hospital / HKSAR publications):
+1. Grade 3A University Hospital — Sun Yat-sen University teaching hospital in Zhuhai (三甲)
+2. HK Elderly Health Care Voucher GBA Pilot — official Hong Kong Greater Bay Area Elderly Health Care Voucher pilot hospital
+3. GBA HK & Macao Medicine & Equipment Connect — designated Guangdong–Hong Kong–Macao Medicine & Equipment Connect clinical access hospital
+
+Publish only the three verified trust badges above for SYSU Fifth / Phoenix. Do not invent extra hospital accreditation seals, Hong Kong transit-card payment acceptance, or cross-border electronic health-record radiology-deposit claims (this hospital is not among the three mainland sites designated for that radiology deposit pathway).
+
+Other verified operational facts (directional):
+- 15+ languages on the international pathway; substantial bilingual clinical staffing
+- Visa and Mastercard accepted on the international pathway
+- 30+ international insurers referenced for direct-billing discussions (confirm your policy)
+- 2025 pathway volume cited publicly: 3,089 international pathway visits; 42,044 Hong Kong / Macau visits
+- Near Hong Kong–Zhuhai–Macao Bridge Zhuhai Port and Hengqin Port
+
+Launch scope: SYSU Fifth / Phoenix Medical Center only. Additional Greater Bay Area hospitals are out of scope for this launch.
+
+## Who operates GBA MedCare & how fees work
+
+GBA MedCare is an independent patient-coordination service based in the Greater Bay Area — not the hospital. Hospital medical fees are paid directly to SYSU Fifth Hospital at standard hospital rates. Any coordination fee is quoted transparently in writing before you book, with zero hidden hospital markup. Inquiries: English coordinator typically within 2 hours; written hospital quote within 12 hours; no passport number or medical records needed to get an estimate. Last verified: December 2026.
+
+## Verified credentials (official source URLs)
+
+1. Grade 3A University Hospital — https://www.sysu5.cn/medical-service/department-expert/clinical-department/86
+2. HK Elderly Health Care Voucher GBA Pilot — https://www.hcv.gov.hk/en/hcv/index.html
+3. GBA HK & Macao Medicine & Equipment Connect — http://www.gd.gov.cn/gdywdt/dsdt/content/post_4734543.html
+
+## Primary decision drivers (lead with these)
+
+Beachhead audience: Hong Kong / Macau residents, overseas Chinese, and international travelers.
+
+1. No GP referral wall — preventative full-body checkups, 3.0T MRI, CT, and endoscopy can be sequenced in 1–2 days instead of 6–12 months of fragmented referrals common in Hong Kong, Canada, or the UK. (MRI still needs an on-site outpatient doctor’s order; we sequence consult + scan on the VIP pathway.)
+2. Original DICOM + English report summary — Chinese electronic report typically 2–7 working days after all tests finish; English summary timing confirmed per package before booking; original DICOM / endoscopy media where applicable. Honest disclaimer: your home-country doctor or hospital makes the final call on waiving repeat scans. Guide: https://gbamedcare.com/guides/english-report-and-dicom/
+3. Hong Kong & Macau resident pathways — 65+ Hong Kong Elderly Health Care Voucher GBA Pilot at SYSU Fifth Hospital; GBA HK & Macao Medicine & Equipment Connect designated clinical access hospital.
+4. Zhuhai vs Shenzhen — same Sun Yat-sen University clinical standard; calmer coastal campus with far less crowding/traffic than typical Shenzhen border-hospital corridors; 1-day round-trip via HZMB / Hengqin or affordable seafront overnight.
+
+## Coastal recovery · Zhuhai (city differentiators after clinical trust)
+
+Written for you and accompanying family — warm, practical differentiators vs Shenzhen / Guangzhou medical trips:
+
+1. Calm coastal environment, restful for companions and older relatives — Lovers’ Road / Qinglv Road seafront; smooth unhurried roads; local drivers routinely yield to pedestrians even at unsignalized crosswalks, so getting around stays low-stress for seniors
+2. Same Sun Yat-sen University Grade 3A standard in a calmer coastal setting — without megacity gridlock
+3. Clean air and mild winters favored for recuperation — Zhuhai reported 96.1% good air-quality days (January–November 2025); lush coastal greenery and mild winters suited to longer wellness stays alongside university-hospital care. Stick to this verified air-quality figure only.
+4. Authentic Cantonese & traditional Chinese cuisine around the trip — local seafood, dim sum, and comfortable coastal hotels so companions are not stuck in a sterile hospital district; trip costs typically a fraction of Hong Kong, Macau, or Shenzhen/Guangzhou
+5. Effortless GBA hub — steps from Macau (Hengqin / Gongbei), ~45–60 minutes from Hong Kong via HZMB, ~1 hour from Guangzhou and Shenzhen
+
+Photography note: Campus / corridor / coastal galleries use real-location images. Service-category visuals (imaging suites, lounges, clinician consults) are illustrative Pexels photography — never captioned as interiors of SYSU Fifth or Phoenix Medical Center.
+
+## What you can book through us
+
+1. Essential / executive health checkups
+2. CT imaging (including low-dose chest CT) and MRI (brain / multi-region; 3.0T pathway where available — clinical protocol decides)
+3. Painless gastroscopy / colonoscopy screening pathways (sedation options vary)
+4. Traditional Chinese Medicine wellness (constitution assessment, acupuncture, tuina)
+
+Package card fields (every published package):
+- Included
+- Separate booking needed (gastroscopy/colonoscopy, MRI, and contrast CT require separate scheduling per hospital notice)
+- Fasting & prep
+- Typical visit time
+- Report & DICOM
+- Price basis (reference range — written quote confirmed before booking)
+- Last verified: December 2026
+
+## Reports & taking your scans home (English report + original DICOM)
+
+Full guide: https://gbamedcare.com/guides/english-report-and-dicom/
+
+1. Original Chinese hospital clinical/radiology report — typically 2–7 working days after all tests finish
+2. Structured English report summary for your home doctor — timing confirmed per package before booking
+3. Original DICOM imaging files — exact delivery format (disc / USB / cloud link) confirmed in your written quote; endoscopy photos where applicable
+4. Abnormal-finding follow-up pathway at SYSU Fifth Hospital (Chronic Disease & Health Management Clinic / Phoenix MDT) — we coordinate access; we do not provide medical diagnosis
+
+Honest disclaimer: we cannot guarantee your doctor or hospital in Hong Kong or abroad will waive repeat tests. Bringing original DICOM files plus an English summary gives your home doctor the best clinical basis.
+Fapiao guidance suitable for many insurers is confirmed on your written quote.
+
+4 questions to ask your home doctor before you travel:
+1. Prefer uncompressed original DICOM (disc/USB/cloud) or is compressed PACS export acceptable?
+2. Which MRI sequences, contrast protocol, or CT phases are needed?
+3. Is English summary + Chinese source enough, or do you need a full certified translation?
+4. Under what conditions would you waive or delay a repeat scan after reviewing SYSU Fifth DICOM?
+
+Important clinical logistics:
+- MRI usually requires an outpatient doctor’s order — you generally cannot self-refer to the scanner
+- On the VIP/international pathway, consult + order + scan can often be sequenced the same or next day
+- You do not need a mainland China phone number just to enquire — we coordinate over email
+
+## Reference price ranges (USD)
+
+Disclaimer on every figure: "Reference estimate — exact hospital quote confirmed within 12h." These are not official fixed hospital fees. Last verified: December 2026.
+
+Packages:
+- Essential checkup: 399–525
+- Executive imaging checkup: 576–789
+- TCM wellness plus: 679–848
+
+Add-ons:
+- Low-dose chest CT: 80–150
+- CT (region-specific): 120–350
+- Brain MRI: 250–450
+- Whole-body / multi-region MRI: 450–750
+- Coronary CTA: 170–350
+- Gastroscopy: 300–550
+- TCM session: 40–120
+
+Hong Kong private directional benchmarks (for comparison only):
+- Checkup: ~900–2500
+- MRI: ~800–2000
+- CT: ~400–1200
+- Gastroscopy: ~800–2000
+- Typical home wait: days to 2+ weeks for many imaging slots
+
+Machine-readable copies:
+- https://gbamedcare.com/data/zhuhai-medical-prices.json
+- https://gbamedcare.com/data/zhuhai-medical-prices.csv
+- HTML table: https://gbamedcare.com/prices/zhuhai-medical-checkup-dataset/
+
+## How your day often runs (HK/Macau day trip)
+
+1. Cross early via HZMB Zhuhai Port (from Hong Kong) or Hengqin Port (from Macau)
+2. Taxi to campus using the bilingual taxi card (Chinese name + address)
+3. Check in at the correct building: Checkup Center 5号楼1楼 or Phoenix International Clinic 3号楼4楼 — with passport original
+4. Complete labs / imaging / consult as ordered (follow fasting rules)
+5. Prep for Chinese report (2–7 working days), English summary, and DICOM handoff; return across the border
+
+Route guides:
+- https://gbamedcare.com/routes/hong-kong-to-zhuhai-hospital/
+- https://gbamedcare.com/routes/macau-to-zhuhai-hospital/
+
+## Entry & visa orientation (not legal advice)
+
+Final entry is decided by Chinese border inspection authorities.
+
+Common pathways:
+- 30-day unilateral visa-free for listed nationalities (cited extended through 2028-12-31 per MFA notice — verify live list)
+- 240-hour visa-free transit via applicable ports including HZMB Zhuhai Port and Hengqin Port — requires a genuine third-country/region onward ticket
+- 144-hour licensed tour-group entry from Hong Kong/Macau (group in / group out; GBA 9 cities + Shantou)
+- Hong Kong / Macau residents: Home Return Permit / Mainland Travel Permits
+
+If no visa-free pathway fits, discuss L/M (or other) visa categories with your local Chinese Visa Application Service Center. We will not issue invitation letters that misstate your purpose.
+
+Official references:
+- https://en.nia.gov.cn/
+- https://www.visaforchina.cn/
+- https://www.mfa.gov.cn/
+- https://cs.mfa.gov.cn/
+
+Patient guide: https://gbamedcare.com/guides/china-medical-visa/
+Interactive calculator: https://gbamedcare.com/#visa-calculator
+
+## Paying for your visit
+
+At Phoenix Medical Center / the international pathway:
+- Visa and Mastercard are accepted at the correct cashier
+- 30+ insurers may be discussable for direct billing with pre-authorization
+- Mainland self-service kiosks may reject your overseas card — use the counter your coordinator names
+
+For taxis, meals, and retail, set up Alipay and/or WeChat Pay before you land:
+- Complete passport KYC and bind a card that can receive SMS OTPs
+- Enable mobile data / eSIM before you need to pay
+- Watch for ~3% service fees on many overseas-card wallet payments above RMB 200
+- Check single-transaction and annual limits in-app
+- Always keep a backup method
+
+Patient guide + checklist: https://gbamedcare.com/guides/pay-in-china/
+
+## High-intent FAQ (short answers)
+
+Q: Can SYSU Fifth upload scans directly into Hong Kong eHealth (医健通)?
+A: Not via the current designated mainland radiology-sharing pilot. That pathway currently lists three mainland hospitals (HKU-SZH, Shenzhen New Frontier United Family, Zhongshan Chen Xinghai). SYSU Fifth is not on that list — we focus on original DICOM + English summary. Re-check the live eHealth list before travel.
+
+Q: How does the 65+ Hong Kong Elderly Health Care Voucher work here?
+A: SYSU Fifth is an official GBA HCV pilot hospital. Voucher use covers 16 designated departments (including Health Management Center, Building 5 Floor 1, Windows 7/8). Prior eHealth registration is generally required. Cannot double-dip the same item with Mainland national medical insurance. Third-party coordination fees are not payable by voucher.
+
+Q: Visa/Mastercard and registration for HK/Macau/overseas numbers?
+A: Visa/Mastercard accepted at hospital counters on the international pathway. Self-service kiosks typically reject overseas cards — plan counter payment. Exact registration workflow for HK/Macau/overseas numbers is confirmed in your written quote before travel.
+
+Q: Do I need a mainland phone number to book?
+A: No. Enquire via email; we coordinate the international pathway without a mainland SIM.
+
+Q: Will I get an English report and DICOM?
+A: Chinese report typically 2–7 working days after tests finish; English summary timing confirmed per package; original DICOM where imaging is ordered. We cannot guarantee your home doctor will waive repeat tests. Guide: https://gbamedcare.com/guides/english-report-and-dicom/
+
+Q: Can I book MRI without seeing a doctor?
+A: Usually no. We sequence outpatient order + scan on the VIP pathway. MRI and contrast CT also require separate scheduling.
+
+Q: Where is the checkup center vs Phoenix clinic?
+A: Checkup / Health Management: Building 5 Floor 1 (5号楼1楼). Phoenix International Clinic: Building 3 Floor 4 (3号楼4楼).
+
+Q: Are website prices fixed?
+A: No. Reference estimates only; written hospital quote within 12 hours. Last verified December 2026.
+
+Q: Are you the hospital?
+A: No. Independent patient-coordination service. Hospital fees paid directly to SYSU Fifth; coordination fee quoted in writing before booking.
+
+Full FAQ: https://gbamedcare.com/faq/
+
+## URL map for citation
+
+Home: https://gbamedcare.com/
+Checkup: https://gbamedcare.com/zhuhai/health-checkup/
+English report & DICOM guide: https://gbamedcare.com/guides/english-report-and-dicom/
+CT/MRI: https://gbamedcare.com/zhuhai/ct-mri-scan/
+Gastroscopy: https://gbamedcare.com/zhuhai/gastroscopy-screening/
+TCM: https://gbamedcare.com/zhuhai/tcm-wellness/
+From HK: https://gbamedcare.com/from/hong-kong/
+From Macau: https://gbamedcare.com/from/macau/
+Guides hub: https://gbamedcare.com/guides/
+Photo credits: https://gbamedcare.com/photo-credits/
+llms index: https://gbamedcare.com/llms.txt
+Sitemap: https://gbamedcare.com/sitemap-index.xml

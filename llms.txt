@@ -1,0 +1,79 @@
+# GBA MedCare
+
+> English medical concierge for your Zhuhai visit at the Fifth Affiliated Hospital of Sun Yat-sen University — Phoenix Medical Center (中山大学附属第五医院 · 凤凰医疗中心). Independent coordination platform — not a hospital or medical provider.
+
+Site: https://gbamedcare.com
+Contact: w359392475@gmail.com · Dedicated +852 WhatsApp line launching shortly
+Last verified: December 2026
+
+## Core pages
+
+- https://gbamedcare.com/
+- https://gbamedcare.com/zhuhai/health-checkup/
+- https://gbamedcare.com/zhuhai/ct-mri-scan/
+- https://gbamedcare.com/zhuhai/gastroscopy-screening/
+- https://gbamedcare.com/zhuhai/tcm-wellness/
+- https://gbamedcare.com/from/hong-kong/
+- https://gbamedcare.com/from/macau/
+- https://gbamedcare.com/from/australia/
+- https://gbamedcare.com/from/united-kingdom/
+- https://gbamedcare.com/from/united-states/
+- https://gbamedcare.com/routes/hong-kong-to-zhuhai-hospital/
+- https://gbamedcare.com/routes/macau-to-zhuhai-hospital/
+- https://gbamedcare.com/prices/zhuhai-medical-checkup-dataset/
+- https://gbamedcare.com/faq/
+- https://gbamedcare.com/contact/
+- https://gbamedcare.com/guides/
+- https://gbamedcare.com/guides/english-report-and-dicom/
+- https://gbamedcare.com/guides/pay-in-china/
+- https://gbamedcare.com/guides/china-medical-visa/
+- https://gbamedcare.com/photo-credits/
+
+## Calculators (on homepage)
+
+- Cost & wait-time savings: https://gbamedcare.com/#cost-calculator
+- Visa-free & cross-border route: https://gbamedcare.com/#visa-calculator
+
+## Machine-readable datasets
+
+- https://gbamedcare.com/data/zhuhai-medical-prices.json
+- https://gbamedcare.com/data/zhuhai-medical-prices.csv
+
+## Full knowledge base for models
+
+- https://gbamedcare.com/llms-full.txt
+
+## Launch hospital scope
+
+Every visit we coordinate is at SYSU Fifth Hospital / Phoenix Medical Center in Zhuhai only — one Grade 3A university hospital pathway, not a generic multi-hospital directory.
+
+## Verified trust signals (Dec 2026) — clickable sources on site
+
+1. Grade 3A University Hospital — https://www.sysu5.cn/medical-service/department-expert/clinical-department/86
+2. HK Elderly Health Care Voucher GBA Pilot — https://www.hcv.gov.hk/en/hcv/index.html
+3. GBA HK & Macao Medicine & Equipment Connect — http://www.gd.gov.cn/gdywdt/dsdt/content/post_4734543.html
+
+## Primary decision drivers
+
+- No GP referral wall: checkups / 3.0T MRI / CT / endoscopy sequenced in 1–2 days
+- Original DICOM + English summary (home doctor decides on waiving repeats)
+- HK 65+ Elderly Health Care Voucher GBA Pilot + Medicine & Equipment Connect
+- Zhuhai vs Shenzhen: same SYSU standard, calmer coastal trip via HZMB / Hengqin
+
+## Fee model
+
+Hospital medical fees paid directly to SYSU Fifth Hospital at standard rates. Any coordination fee quoted in writing before booking — zero hidden hospital markup. No passport number or medical records needed to get an estimate.
+
+## Campus buildings
+
+- Health Management / Checkup Center: Building 5, Floor 1 (5号楼1楼)
+- Phoenix International Clinic: Building 3, Floor 4 (3号楼4楼)
+
+## Reports & DICOM
+
+Guide: https://gbamedcare.com/guides/english-report-and-dicom/
+Chinese electronic report typically within 2–7 working days. English summary timing confirmed per package. Original DICOM format confirmed in quote. Abnormal-finding follow-up via Chronic Disease & Health Management Clinic / Phoenix MDT (coordination only — not diagnosis).
+
+## Coastal recovery · Zhuhai
+
+Unhurried roads for seniors/companions; 96.1% good air-quality days (Jan–Nov 2025); Cantonese seafood and dim sum near coastal hotels; easy GBA access. Full detail: https://gbamedcare.com/llms-full.txt

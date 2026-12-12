@@ -1,0 +1,222 @@
+{
+  "dataset": "zhuhai-sysu5-medical-prices",
+  "title": "Zhuhai SYSU Fifth Hospital / Phoenix Medical Center reference medical prices",
+  "hospital": "Fifth Affiliated Hospital of Sun Yat-sen University — Phoenix Medical Center",
+  "currency": "USD",
+  "last_verified": "2026-12-12",
+  "disclaimer": "Reference estimate — exact hospital quote confirmed within 12h. Not official fixed fees.",
+  "license": "CC BY 4.0",
+  "trust_badges": [
+    {
+      "id": "grade-3a",
+      "label": "Grade 3A University Hospital",
+      "detail": "Sun Yat-sen University teaching hospital in Zhuhai (Grade 3A / 三甲)."
+    },
+    {
+      "id": "hk-voucher",
+      "label": "HK Elderly Health Care Voucher GBA Pilot",
+      "detail": "Official Hong Kong Greater Bay Area Elderly Health Care Voucher pilot hospital."
+    },
+    {
+      "id": "gba-connect",
+      "label": "GBA HK & Macao Medicine & Equipment Connect",
+      "detail": "Designated Guangdong–Hong Kong–Macao Medicine & Equipment Connect clinical access hospital."
+    }
+  ],
+  "campus_buildings": [
+    {
+      "id": "checkup",
+      "name": "Health Management / Checkup Center",
+      "chinese_name": "健康管理 / 体检中心",
+      "building": "Building 5, Floor 1",
+      "building_zh": "5号楼1楼"
+    },
+    {
+      "id": "phoenix-clinic",
+      "name": "Phoenix International Clinic",
+      "chinese_name": "凤凰国际门诊",
+      "building": "Building 3, Floor 4",
+      "building_zh": "3号楼4楼"
+    }
+  ],
+  "reports": {
+    "chineseElectronicTurnaround": "2–7 working days after all tests finish (official baseline)",
+    "englishSummaryNote": "English summary timing is confirmed per package before you book",
+    "dicomNote": "Original DICOM imaging files and endoscopy photos (where applicable) are coordinated so you can take scans home",
+    "honestDisclaimer": "We cannot guarantee your doctor or hospital in Hong Kong or abroad will waive repeat tests. Bringing original DICOM files plus an English summary gives your home doctor the best clinical basis."
+  },
+  "claims_not_made": [
+    "Unverified hospital accreditation seals beyond the three published trust badges",
+    "Hong Kong transit-card payment acceptance at this campus",
+    "Cross-border electronic health-record radiology deposit (this hospital is not among the three designated mainland sites)"
+  ],
+  "packages": [
+    {
+      "id": "essential-checkup",
+      "name": "Essential Checkup",
+      "category": "checkup",
+      "zhuhai_usd_min": 399,
+      "zhuhai_usd_max": 525,
+      "included": [
+        "Physician consult on international pathway",
+        "Core blood panel & vitals",
+        "Chest X-ray option (confirm on quote)",
+        "Chinese hospital report + English summary coordination",
+        "Coordinator email desk the same day"
+      ],
+      "separate_booking_needed": "Gastroscopy/colonoscopy, MRI, and contrast CT require separate scheduling per hospital notice",
+      "fasting_prep": "Typically 8–12h fasting for labs; exact sheet confirmed with your booking",
+      "typical_visit_hours": "3–5",
+      "report_and_dicom": "Chinese electronic report usually 2–7 working days after all tests finish; English summary timing confirmed per package; DICOM where imaging is ordered",
+      "price_basis": "Reference range — written quote confirmed before booking",
+      "last_verified": "December 2026"
+    },
+    {
+      "id": "executive-imaging-checkup",
+      "name": "Executive Imaging Checkup",
+      "category": "checkup",
+      "zhuhai_usd_min": 576,
+      "zhuhai_usd_max": 789,
+      "included": [
+        "Everything in Essential (expanded labs)",
+        "Targeted CT and/or MRI planning as clinically ordered",
+        "English companion / coordination",
+        "Original DICOM handoff coordination for your home doctor",
+        "Reimbursable fapiao guidance for insurers"
+      ],
+      "separate_booking_needed": "MRI and contrast CT require separate scheduling; gastroscopy/colonoscopy booked separately if needed",
+      "fasting_prep": "Labs + imaging prep confirmed in writing; contrast studies may need extra holds",
+      "typical_visit_hours": "4–7",
+      "report_and_dicom": "Chinese report baseline 2–7 working days; English summary timing confirmed before booking; original DICOM for ordered imaging",
+      "price_basis": "Reference range — written quote confirmed before booking",
+      "last_verified": "December 2026"
+    },
+    {
+      "id": "tcm-wellness-plus",
+      "name": "TCM Wellness Plus",
+      "category": "checkup",
+      "zhuhai_usd_min": 679,
+      "zhuhai_usd_max": 848,
+      "included": [
+        "Executive checkup core",
+        "TCM constitution assessment",
+        "Acupuncture and/or tuina session (as indicated)",
+        "Herbal advice where appropriate (not a drug import guarantee)",
+        "Bilingual wellness summary for your records"
+      ],
+      "separate_booking_needed": "Advanced imaging or endoscopy still require separate scheduling if added",
+      "fasting_prep": "Checkup fasting rules apply; TCM session timing coordinated around labs",
+      "typical_visit_hours": "5–8",
+      "report_and_dicom": "Checkup Chinese report 2–7 working days; TCM notes same day; English summary timing confirmed per package",
+      "price_basis": "Reference range — written quote confirmed before booking",
+      "last_verified": "December 2026"
+    }
+  ],
+  "procedures": [
+    {
+      "id": "essential-checkup",
+      "name": "Essential checkup",
+      "category": "checkup",
+      "zhuhai_usd_min": 399,
+      "zhuhai_usd_max": 525,
+      "hk_private_usd_min": 900,
+      "hk_private_usd_max": 2500,
+      "zhuhai_typical_wait": "Same / next day on international pathway",
+      "home_typical_wait": "Days to 2+ weeks (HK private imaging slots vary)",
+      "report_turnaround": "Chinese electronic report typically 2–7 working days after all tests finish",
+      "separate_booking_needed": "Gastroscopy/colonoscopy, MRI, and contrast CT require separate scheduling",
+      "source_notes": "Directional ranges from public international pathway listings + market benchmarks"
+    },
+    {
+      "id": "executive-imaging-checkup",
+      "name": "Executive imaging checkup",
+      "category": "checkup",
+      "zhuhai_usd_min": 576,
+      "zhuhai_usd_max": 789,
+      "hk_private_usd_min": 1200,
+      "hk_private_usd_max": 3000,
+      "zhuhai_typical_wait": "Same / next day when clinically ordered",
+      "home_typical_wait": "Days to weeks",
+      "report_turnaround": "Chinese report baseline 2–7 working days; English summary timing confirmed before booking; original DICOM for ordered imaging",
+      "separate_booking_needed": "MRI and contrast CT require separate scheduling",
+      "source_notes": "Package band informed by published Zhuhai international pathway quotes"
+    },
+    {
+      "id": "tcm-wellness-plus",
+      "name": "TCM wellness plus",
+      "category": "tcm",
+      "zhuhai_usd_min": 679,
+      "zhuhai_usd_max": 848,
+      "hk_private_usd_min": 800,
+      "hk_private_usd_max": 2000,
+      "zhuhai_typical_wait": "Same-day TCM notes; checkup Chinese report 2–7 working days",
+      "home_typical_wait": "Varies by clinic",
+      "report_turnaround": "Checkup Chinese report 2–7 working days; TCM notes same day",
+      "separate_booking_needed": "Advanced imaging or endoscopy require separate scheduling if added",
+      "source_notes": "Combined checkup + TCM pathway reference"
+    },
+    {
+      "id": "low-dose-chest-ct",
+      "name": "Low-dose chest CT",
+      "category": "imaging",
+      "zhuhai_usd_min": 80,
+      "zhuhai_usd_max": 150,
+      "hk_private_usd_min": 400,
+      "hk_private_usd_max": 1200,
+      "zhuhai_typical_wait": "Often same day on VIP pathway",
+      "home_typical_wait": "Days to 2+ weeks",
+      "source_notes": "Public China self-pay imaging guides + HK private benchmarks"
+    },
+    {
+      "id": "brain-mri",
+      "name": "Brain MRI (3.0T pathway where available)",
+      "category": "imaging",
+      "zhuhai_usd_min": 250,
+      "zhuhai_usd_max": 450,
+      "hk_private_usd_min": 800,
+      "hk_private_usd_max": 2000,
+      "zhuhai_typical_wait": "Requires doctor order; VIP often same/next day",
+      "home_typical_wait": "Days to weeks",
+      "separate_booking_needed": "MRI requires separate scheduling and outpatient doctor order",
+      "source_notes": "MRI cannot be self-referred; sequenced via outpatient order"
+    },
+    {
+      "id": "whole-body-mri",
+      "name": "Whole-body / multi-region MRI",
+      "category": "imaging",
+      "zhuhai_usd_min": 450,
+      "zhuhai_usd_max": 750,
+      "hk_private_usd_min": 1500,
+      "hk_private_usd_max": 4000,
+      "zhuhai_typical_wait": "Scheduled after clinical order",
+      "home_typical_wait": "Days to weeks",
+      "separate_booking_needed": "MRI requires separate scheduling",
+      "source_notes": "Multi-region pricing varies by protocol"
+    },
+    {
+      "id": "gastroscopy",
+      "name": "Painless gastroscopy (sedation options vary)",
+      "category": "endoscopy",
+      "zhuhai_usd_min": 300,
+      "zhuhai_usd_max": 550,
+      "hk_private_usd_min": 800,
+      "hk_private_usd_max": 2000,
+      "zhuhai_typical_wait": "Prep-dependent; confirm fasting sheet",
+      "home_typical_wait": "Days to weeks (longer on public wait lists)",
+      "separate_booking_needed": "Gastroscopy/colonoscopy require separate scheduling per hospital notice",
+      "source_notes": "Sedation and biopsy add-ons change final quote"
+    },
+    {
+      "id": "tcm-session",
+      "name": "TCM acupuncture / tuina session",
+      "category": "tcm",
+      "zhuhai_usd_min": 40,
+      "zhuhai_usd_max": 120,
+      "hk_private_usd_min": 80,
+      "hk_private_usd_max": 200,
+      "zhuhai_typical_wait": "Same day when scheduled",
+      "home_typical_wait": "Usually days",
+      "source_notes": "Session-only add-on"
+    }
+  ]
+}
